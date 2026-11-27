@@ -4627,6 +4627,10 @@ PrefabInstance:
       value: Timer
       objectReference: {fileID: 0}
     - target: {fileID: 2786906835944041138, guid: c6b26ea56bcc25a4fbebf23631316314, type: 3}
+      propertyPath: timeLeft
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2786906835944041138, guid: c6b26ea56bcc25a4fbebf23631316314, type: 3}
       propertyPath: timeText
       value: 
       objectReference: {fileID: 2045940044}
