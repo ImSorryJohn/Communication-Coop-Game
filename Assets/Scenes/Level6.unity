@@ -2258,16 +2258,6 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -11, y: -10, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: -10, y: -10, z: 0}
     second:
       serializedVersion: 2
@@ -5000,13 +4990,13 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 478
+  - m_RefCount: 477
     m_Data: {fileID: 11400000, guid: 639cbfe297311b94b8f0c24d0ecf9a7f, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 478
+  - m_RefCount: 477
     m_Data: {fileID: -9163426285224168042, guid: 012ac5263c5ac7444b39fbfe7841463e, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 478
+  - m_RefCount: 477
     m_Data:
       e00: 1
       e01: 0
@@ -5025,7 +5015,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 478
+  - m_RefCount: 477
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -5230,18 +5220,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 6800143242157888190, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 7897798477212556154, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
-      propertyPath: m_Name
-      value: PlayerYellow Variant
-      objectReference: {fileID: 0}
-    - target: {fileID: 7897798477212556154, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 3698194521649888914, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21
@@ -5281,6 +5259,18 @@ PrefabInstance:
     - target: {fileID: 3698194521649888914, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6800143242157888190, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7897798477212556154, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
+      propertyPath: m_Name
+      value: PlayerYellow Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 7897798477212556154, guid: 92a12c334f66bae4fa44624066e66cd7, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5829,7 +5819,7 @@ PrefabInstance:
     - target: {fileID: 4849420565192468452, guid: 9518ec03b9e89c443a7a58dc0f3861da, type: 3}
       propertyPath: enteredTrigger.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 148180958}
     - target: {fileID: 4849420565192468452, guid: 9518ec03b9e89c443a7a58dc0f3861da, type: 3}
       propertyPath: enteredTrigger.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -6040,7 +6030,7 @@ PrefabInstance:
     - target: {fileID: 5578831123329556472, guid: 29e26bc97457a63488bc3bf28469a90d, type: 3}
       propertyPath: timeUp.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1767693343}
     - target: {fileID: 5578831123329556472, guid: 29e26bc97457a63488bc3bf28469a90d, type: 3}
       propertyPath: timeUp.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_BoolArgument
       value: 1
