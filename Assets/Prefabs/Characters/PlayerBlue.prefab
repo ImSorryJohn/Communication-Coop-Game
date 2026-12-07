@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5628838154038710036}
   - component: {fileID: 5484297456261191303}
   - component: {fileID: 1768676514630363585}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlayerBlue
   m_TagString: Blue
   m_Icon: {fileID: 0}
@@ -133,7 +133,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 20.48, y: 20.48}
+    oldSize: {x: 1.024, y: 1.024}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -194,7 +194,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3822253776941185166}
   - component: {fileID: 5741591263060092992}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}

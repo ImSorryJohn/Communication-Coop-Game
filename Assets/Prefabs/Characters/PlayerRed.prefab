@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8431770998182246920}
   - component: {fileID: 4337208534137196026}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,7 +104,7 @@ GameObject:
   - component: {fileID: 7919737657180082438}
   - component: {fileID: 7004574855588485123}
   - component: {fileID: 884535952905758892}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlayerRed
   m_TagString: Red
   m_Icon: {fileID: 0}

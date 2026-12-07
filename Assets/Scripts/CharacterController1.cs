@@ -12,6 +12,8 @@ public class CharacterController1 : MonoBehaviour
 
     public Transform groundCheck;
     public LayerMask groundLayer;
+
+    public int playerNumber;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -27,17 +29,66 @@ public class CharacterController1 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.W) && isGrounded())
+        if (playerNumber == 1)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpStrength);
+            if (Input.GetKeyDown(KeyCode.W) && isGrounded())
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpStrength);
+            }
+            if (Input.GetKey(KeyCode.A))
+            {
+                transform.position += transform.right * -movementSpeed * Time.deltaTime;
+            }
+            if (Input.GetKey(KeyCode.D))
+            {
+                transform.position += transform.right * movementSpeed * Time.deltaTime;
+            }
         }
-        if (Input.GetKey(KeyCode.A))
+        else if (playerNumber == 2)
         {
-            transform.position += transform.right * -movementSpeed * Time.deltaTime;
+            if (Input.GetKeyDown(KeyCode.UpArrow) && isGrounded())
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpStrength);
+            }
+            if (Input.GetKey(KeyCode.LeftArrow))
+            {
+                transform.position += transform.right * -movementSpeed * Time.deltaTime;
+            }
+            if (Input.GetKey(KeyCode.RightArrow))
+            {
+                transform.position += transform.right * movementSpeed * Time.deltaTime;
+            }
         }
-        if (Input.GetKey(KeyCode.D))
+        else if (playerNumber == 3)
         {
-            transform.position += transform.right * movementSpeed * Time.deltaTime;
+            if ((Input.GetKeyDown(KeyCode.G) || Input.GetKeyDown(KeyCode.Keypad8)) && isGrounded())
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpStrength);
+            }
+            if (Input.GetKey(KeyCode.V) || Input.GetKey(KeyCode.Keypad4))
+            {
+                transform.position += transform.right * -movementSpeed * Time.deltaTime;
+            }
+            if (Input.GetKey(KeyCode.N) || Input.GetKey(KeyCode.Keypad6))
+            {
+                transform.position += transform.right * movementSpeed * Time.deltaTime;
+            }
         }
+        else if (playerNumber == 4)
+        {
+            if (Input.GetKeyDown(KeyCode.I) && isGrounded())
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpStrength);
+            }
+            if (Input.GetKey(KeyCode.J))
+            {
+                transform.position += transform.right * -movementSpeed * Time.deltaTime;
+            }
+            if (Input.GetKey(KeyCode.L))
+            {
+                transform.position += transform.right * movementSpeed * Time.deltaTime;
+            }
+        }
+        
     }
 }
