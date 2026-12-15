@@ -20,6 +20,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerRed Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 1807703867601219243, guid: 77ca5c0809a34af45a699408b3dd5e74, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2550226583136457656, guid: b7e895c90bcbfbd4d93621231b3b493b, type: 3}
+    - target: {fileID: 7919737657180082438, guid: 77ca5c0809a34af45a699408b3dd5e74, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 20.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919737657180082438, guid: 77ca5c0809a34af45a699408b3dd5e74, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 20.48
+      objectReference: {fileID: 0}
     - target: {fileID: 8206512001299096791, guid: 77ca5c0809a34af45a699408b3dd5e74, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25

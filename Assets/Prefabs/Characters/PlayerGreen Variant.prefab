@@ -48,6 +48,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5587675232409616054, guid: 72da6f52c5b31cc418af711c0f3ef09e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -501809702037376304, guid: 067e50a2ff850af46a0aff41be7dc46f, type: 3}
     - target: {fileID: 7859327467644414394, guid: 72da6f52c5b31cc418af711c0f3ef09e, type: 3}
       propertyPath: m_Name
       value: PlayerGreen Variant
