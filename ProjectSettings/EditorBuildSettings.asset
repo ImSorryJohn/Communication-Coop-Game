@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/StoryScene.unity
+    guid: 202aa76b415652042bd22b39dcac34df
+  - enabled: 1
     path: Assets/Scenes/4PlayerTest.unity
     guid: 5b26e921f00f473499bd50b3b666358c
   - enabled: 1
@@ -32,6 +35,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level8.unity
     guid: 72a09784ce6347842b7df02e43885df0
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: e811b00738efc0c4e8749394fef8a89c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

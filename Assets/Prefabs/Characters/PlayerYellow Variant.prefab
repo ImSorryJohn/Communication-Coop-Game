@@ -12,6 +12,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 2527217099589609963, guid: 6a4a5b28907713545aa895188ec06529, type: 3}
+    - target: {fileID: 724620160870574181, guid: 7c3412d62fcd9304fa667f7043e88545, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 724620160870574181, guid: 7c3412d62fcd9304fa667f7043e88545, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 724620160870574181, guid: 7c3412d62fcd9304fa667f7043e88545, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2601814882491281430, guid: 7c3412d62fcd9304fa667f7043e88545, type: 3}
       propertyPath: m_Name
       value: PlayerYellow Variant
